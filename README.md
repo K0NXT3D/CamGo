@@ -7,7 +7,8 @@ and unattended ground systems.
 All camera control is performed explicitly via command-line invocation.  
 An embedded HTTP server provides a **view-only camera feed** for monitoring purposes.
 
-This is **not a user-facing application**. It is an operational imaging tool.
+This is **not a user-facing application**.
+It is an operational imaging tool.
 
 ######################################################################################
 ## Features
